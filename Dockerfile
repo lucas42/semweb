@@ -1,4 +1,4 @@
-FROM php:8.6-apache
+FROM php:8.6.1-apache
 ARG VERSION
 ENV VERSION=$VERSION
 
